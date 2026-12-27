@@ -7,6 +7,7 @@ public class NotificationTest {
                 + "All students are expected to attend and arrive on time.";
 
         service.add(new SmsNotification("0241234567", longMessage));
+        service.add(new SmsNotification("0241234567", "A".repeat(170)));
         service.add(new EmailNotification("student@example.com", "Your assignment has been received."));
         service.add(new PushNotification("tok_1234567890", "A new notice is available."));
         service.add(new SmsNotification("12345", "This recipient is invalid."));
